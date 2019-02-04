@@ -1,3 +1,4 @@
+# Event
 **Event Link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/**
 
 Wednesday, February 6, 2019
@@ -16,3 +17,18 @@ It is the platform of choice for many large enterprise blockchain solutions such
 
 **What are Docker containers?**
 A Docker container (image) is a lightweight, standalone, executable package of software that includes everything needed to run an application: code, runtime, system tools, system libraries and settings.
+
+# Tutorial Objectives: Understanding the prerequisites for installing Hyperledger Fabric
+* https://hyperledger-fabric.readthedocs.io/en/latest
+* or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html
+
+# Virtual Machines (Oracle VirtualBox) and Containers (Docker)
+* https://docs.docker.com/get-started/
+* or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
+
+# My Installation:
+1. a windows 10 laptop with
+1. a virtualbox hypervisor that is running
+1. a ubuntu virtual machine with
+1. fabric-samples docker images and containers
+

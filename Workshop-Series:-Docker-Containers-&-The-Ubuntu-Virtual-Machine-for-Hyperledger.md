@@ -1,6 +1,6 @@
 
 
-# Tutorial Objectives: Understanding the prerequisites for installing Hyperledger Fabric
+# Workshop Objectives: Understanding the prerequisites for installing Hyperledger Fabric
 * https://hyperledger-fabric.readthedocs.io/en/latest
 * or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html
 

@@ -36,6 +36,6 @@ A Docker container (image) is a lightweight, standalone, executable package of s
 1. a windows 10 laptop 
 1. a virtualbox hypervisor: https://www.virtualbox.org/wiki/Downloads
 1. a ubuntu virtual machine:
-1. 1. installation iso: https://www.ubuntu.com/download/desktop or http://releases.ubuntu.com/16.04/
-1. 1. installation instructions: https://websiteforstudents.com/how-to-install-ubuntu-16-04-17-10-18-04-guest-machines-on-virtualbox/
+2. installation iso: https://www.ubuntu.com/download/desktop or http://releases.ubuntu.com/16.04/
+2. installation instructions: https://websiteforstudents.com/how-to-install-ubuntu-16-04-17-10-18-04-guest-machines-on-virtualbox/
 1. fabric-samples docker images and containers

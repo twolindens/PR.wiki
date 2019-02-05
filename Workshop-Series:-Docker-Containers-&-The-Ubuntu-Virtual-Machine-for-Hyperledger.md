@@ -52,7 +52,7 @@ A Docker container (image) is a lightweight, standalone, executable package of s
 
 # Next Steps
 ## The BlockchainHub Cources
-https://theblockchainhub.com/academy/
+* https://theblockchainhub.com/academy/
 
 ## Community Resources
 * The BlockchainHub public slack channel and meetup page: https://theblockchainhub.com/community/

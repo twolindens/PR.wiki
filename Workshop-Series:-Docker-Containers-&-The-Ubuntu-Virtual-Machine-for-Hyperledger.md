@@ -4,7 +4,7 @@
 
 # Virtual Machines (Oracle VirtualBox) and Containers (Docker)
 
-### Understanding the difference between virtual machines and containers
+### Understanding virtual machines and containers
 * https://docs.docker.com/get-started/ and https://github.com/twolindens/PR/blob/master/VMvsContainer.pdf
 * or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
 

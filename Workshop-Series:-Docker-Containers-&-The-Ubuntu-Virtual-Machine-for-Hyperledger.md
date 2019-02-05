@@ -55,5 +55,5 @@ A Docker container (image) is a lightweight, standalone, executable package of s
 https://theblockchainhub.com/academy/
 
 ## Community Resources
-* The BlockchainHub public slack channel or meetup page: https://theblockchainhub.com/community/
-* Hyperledger-Toronto meetup https://www.meetup.com/Hyperledger-Toronto/ and weekly office hours for technical discussion on Thursdays 2-3pm https://discord.gg/hPkEWPT 
+* The BlockchainHub public slack channel and meetup page: https://theblockchainhub.com/community/
+* Hyperledger-Toronto meetup page https://www.meetup.com/Hyperledger-Toronto/ and weekly office hours for technical discussions on Thursdays 2-3pm https://discord.gg/hPkEWPT 

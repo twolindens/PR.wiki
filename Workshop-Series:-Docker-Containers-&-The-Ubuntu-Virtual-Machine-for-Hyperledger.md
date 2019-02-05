@@ -16,9 +16,9 @@
 
 ###  My Installation Links:
 1. a windows 10 laptop 
-1. a virtualbox hypervisor: https://www.virtualbox.org/wiki/Downloads
+1. a virtualbox hypervisor: https://www.virtualbox.org/wiki/Downloads . Install Platform packages and Extension Pack.
 1. a ubuntu virtual machine:
-   - installation iso: https://www.ubuntu.com/download/desktop or http://releases.ubuntu.com/16.04/
+   - installation iso: https://www.ubuntu.com/download/desktop or http://releases.ubuntu.com/16.04/ . We have tested Ubuntu version 16.04. 
    - installation instructions: https://websiteforstudents.com/how-to-install-ubuntu-16-04-17-10-18-04-guest-machines-on-virtualbox/
    - Install OS updates
    - Install Guest Additions

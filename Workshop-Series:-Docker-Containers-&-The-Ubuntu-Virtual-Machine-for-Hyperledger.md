@@ -20,10 +20,10 @@
 1. a ubuntu virtual machine:
    - installation iso: https://www.ubuntu.com/download/desktop or http://releases.ubuntu.com/16.04/ . We have tested Ubuntu version 16.04. 
    - installation instructions: https://websiteforstudents.com/how-to-install-ubuntu-16-04-17-10-18-04-guest-machines-on-virtualbox/
-   - Install OS updates
-   - Install Guest Additions
-   - Configure Shared Clipboard Copy
-   - Install LXDE: sudo apt-get install lubuntu-desktop
+   - Install OS updates: `apt-get update` and then `apt-get` upgrade
+   - Install Virtual Box Guest Additions: https://www.addictivetips.com/windows-tips/install-guest-additions-on-virtual-box/
+   - Configure Shared Clipboard Copy: https://www.liberiangeek.net/2013/09/copy-paste-virtualbox-host-guest-machines/
+   - Install LXDE: `sudo apt-get install lubuntu-desktop`
 
 # Hyperledger Fabric
 1. Prerequisites : https://hyperledger-fabric.readthedocs.io/en/latest/prereqs.html

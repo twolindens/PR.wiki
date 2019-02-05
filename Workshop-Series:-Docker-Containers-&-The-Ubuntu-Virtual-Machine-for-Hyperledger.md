@@ -1,10 +1,10 @@
-
-
 # Workshop Objectives: Understanding the prerequisites for installing Hyperledger Fabric
 * https://hyperledger-fabric.readthedocs.io/en/latest
 * or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html
 
 # Virtual Machines (Oracle VirtualBox) and Containers (Docker)
+
+### Understanding the difference between virtual machines and containers
 * https://docs.docker.com/get-started/ and https://github.com/twolindens/PR/blob/master/VMvsContainer.pdf
 * or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
 
@@ -25,11 +25,15 @@
    - Configure Shared Clipboard Copy: https://www.liberiangeek.net/2013/09/copy-paste-virtualbox-host-guest-machines/
    - Install LXDE: `sudo apt-get install lubuntu-desktop`
 
-# Hyperledger Fabric
+# Hyperledger Prerequisites Fabric and Linux Tutorial
 1. Prerequisites : https://hyperledger-fabric.readthedocs.io/en/latest/prereqs.html
-1. Fabric-samples docker images and containers: https://hyperledger-fabric.readthedocs.io/en/latest/install.html
-1. Tutorial Writing First Application: https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html
 
+# Hyperledger Fabric samples and Docker Tutorial
+1. Fabric-samples docker images and containers: https://hyperledger-fabric.readthedocs.io/en/latest/install.html
+
+# Hyperledger Application Demo
+1. Tutorial Writing First Application: https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html
+1. The Building Blocks of a Blockchain Application:  https://github.com/twolindens/PR/blob/master/BlockchainAppIntro_201805.pdf
 # Event
 **Event Link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/**
 

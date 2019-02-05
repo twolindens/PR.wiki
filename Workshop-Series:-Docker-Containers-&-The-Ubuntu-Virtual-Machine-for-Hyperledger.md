@@ -5,7 +5,7 @@
 * or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html
 
 # Virtual Machines (Oracle VirtualBox) and Containers (Docker)
-* https://docs.docker.com/get-started/
+* https://docs.docker.com/get-started/ and https://github.com/twolindens/PR/blob/master/VMvsContainer.pdf
 * or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
 
 ###  My Installation:

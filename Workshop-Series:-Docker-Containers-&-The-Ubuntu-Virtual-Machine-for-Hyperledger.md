@@ -8,7 +8,8 @@
 
 It is the platform of choice for many large enterprise blockchain solutions such as Walmart, Maersk Line and many more...
 
-## The Building Blocks of a Blockchain Application:  https://github.com/twolindens/PR/blob/master/BlockchainAppIntro_201805.pdf
+## The Building Blocks of a Blockchain Application:  
+https://github.com/twolindens/PR/blob/master/BlockchainAppIntro_201805.pdf
 
 
 # Virtual Machines (Oracle VirtualBox) and Containers (Docker)

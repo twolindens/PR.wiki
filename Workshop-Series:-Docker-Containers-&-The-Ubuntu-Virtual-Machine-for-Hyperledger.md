@@ -16,7 +16,7 @@ It is the platform of choice for many large enterprise blockchain solutions such
 
 ### Understanding virtual machines and containers
 **What is a Virtual Machine**
-"A virtual machine is defined as a computer file, typically called an image, which behaves like an actual computer."
+"A [virtual machine](https://azure.microsoft.com/en-ca/overview/what-is-a-virtual-machine/) is defined as a computer file, typically called an image, which behaves like an actual computer."
 
 **What are Docker containers?**
 "A Docker container (image) is a lightweight, standalone, executable package of software that includes everything needed to run an application: code, runtime, system tools, system libraries and settings."

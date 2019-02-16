@@ -3,14 +3,14 @@
 * or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html
 
 # Intro
-## What is Hyperledger?
-"[Hyperledger](https://www.hyperledger.org/) is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, started by IBM, hosted by [The Linux Foundation](https://www.linuxfoundation.org), maintained by leaders in finance, banking, IoT, supply chain, manufacturing and technology. "
-
-It is the platform of choice for many large enterprise blockchain solutions such as Walmart, Maersk Line and many more...
 
 ## The Building Blocks of a Blockchain Application:  
 https://github.com/twolindens/PR/blob/master/BlockchainAppIntro_201805.pdf
 
+## What is Hyperledger?
+"[Hyperledger](https://www.hyperledger.org/) is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, started by IBM, hosted by [The Linux Foundation](https://www.linuxfoundation.org), maintained by leaders in finance, banking, IoT, supply chain, manufacturing and technology. "
+
+It is the platform of choice for many large enterprise blockchain solutions such as Walmart, Maersk Line and many more...
 
 # Virtual Machines (Oracle VirtualBox) and Containers (Docker)
 

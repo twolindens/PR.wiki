@@ -2,9 +2,24 @@
 * https://hyperledger-fabric.readthedocs.io/en/latest
 * or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html
 
+# Intro
+## What is Hyperledger?
+"[Hyperledger](https://www.hyperledger.org/) is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, started by IBM, hosted by [The Linux Foundation](https://www.linuxfoundation.org), maintained by leaders in finance, banking, IoT, supply chain, manufacturing and technology. "
+
+It is the platform of choice for many large enterprise blockchain solutions such as Walmart, Maersk Line and many more...
+
+## The Building Blocks of a Blockchain Application:  https://github.com/twolindens/PR/blob/master/BlockchainAppIntro_201805.pdf
+
+
 # Virtual Machines (Oracle VirtualBox) and Containers (Docker)
 
 ### Understanding virtual machines and containers
+**What is a Virtual Machine**
+"A virtual machine is defined as a computer file, typically called an image, which behaves like an actual computer."
+
+**What are Docker containers?**
+"A Docker container (image) is a lightweight, standalone, executable package of software that includes everything needed to run an application: code, runtime, system tools, system libraries and settings."
+
 * https://docs.docker.com/get-started/ and https://github.com/twolindens/PR/blob/master/VMvsContainer.pdf
 * or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
 
@@ -33,7 +48,8 @@
 
 # Hyperledger Application Demo
 1. Tutorial Writing First Application: https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html
-1. The Building Blocks of a Blockchain Application:  https://github.com/twolindens/PR/blob/master/BlockchainAppIntro_201805.pdf
+
+
 # Event
 **Event Link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/**
 
@@ -46,13 +62,7 @@ Join us for a free two hours intro workshop on getting started with the Hyperled
 
 Starting with a presentation on “The Basic Building Blocks of a Blockchain Application”, we will then quickly move on to a hands-on session on “Hyperledger Fabric Prerequisites: Ubuntu Virtual Machine and Docker containers”. Bring your own laptop and set it up for blockchain development!
 
-**What is Hyperledger?**
-"Hyperledger is an open source collaborative effort created to advance cross-industry blockchain technologies. It is a global collaboration, started by IBM, hosted by The Linux Foundation, maintained by leaders in finance, banking, IoT, supply chain, manufacturing and technology. "
 
-It is the platform of choice for many large enterprise blockchain solutions such as Walmart, Maersk Line and many more...
-
-**What are Docker containers?**
-A Docker container (image) is a lightweight, standalone, executable package of software that includes everything needed to run an application: code, runtime, system tools, system libraries and settings.
 
 # Next Steps
 ## The BlockchainHub Cources

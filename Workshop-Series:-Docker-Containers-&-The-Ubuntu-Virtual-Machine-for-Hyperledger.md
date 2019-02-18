@@ -67,12 +67,12 @@ sudo apt-get install curl
 usermod -aG docker $(whoami)
 ```
 * GO lang: https://github.com/golang/go/wiki/Ubuntu
-```console
+```bash
 sudo add-apt-repository ppa:gophers/archive
 sudo apt-get update
 sudo apt-get install golang-1.11-go
 
-#Add to ~/.bashrc
+#Add to user environment in ~/.bashrc
 export GOPATH=/usr/lib/go-1.11/bin
 export PATH=$PATH:$GOPATH
 ```

@@ -87,7 +87,9 @@ export NODEJSHOME=$HOME/node
 export PATH=$PATH:$GOPATH/bin:$NODEJSHOME/bin
 ```
 * PYTHON:
-
+```bash
+sudo apt-get install -y python-minimal
+```
 # Hyperledger Fabric samples and Docker Tutorial
 1. Fabric-samples docker images and containers: https://hyperledger-fabric.readthedocs.io/en/latest/install.html
 

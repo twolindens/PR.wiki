@@ -1,3 +1,5 @@
+Shortened URL for this page: https://git.io/fhdkn
+
 # Workshop Objectives:  Hyperledger Fabric Prerequisites, Samples and Demo
 * https://hyperledger-fabric.readthedocs.io/en/latest
 * or https://ibm-blockchain.github.io/develop/installing/installing-prereqs.html

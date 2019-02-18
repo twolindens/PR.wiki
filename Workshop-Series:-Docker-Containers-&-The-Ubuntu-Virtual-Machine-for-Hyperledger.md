@@ -60,7 +60,7 @@ Prerequisites script: https://github.com/hyperledger/composer/blob/master/packag
 
 * CURL: apt-get install curl
 * DOCKER and DOCKER compose: Use https://docs.docker.com/install/linux/docker-ce/ubuntu/ and follow the section "Install using the repository". Then add user to docker group 
-`usermod -aG docker $(whoami)`
+```usermod -aG docker $(whoami)```
 * GO lang: `https://dl.google.com/go/go1.11.5.linux-amd64.tar.gz`
 * NODE.JS:
 * PYTHON:

@@ -77,6 +77,10 @@ export GOPATH=/usr/lib/go-1.11/bin
 export PATH=$PATH:$GOPATH
 ```
 * NODE.JS:
+```
+curl -O https://nodejs.org/dist/v8.9.4/node-v8.9.4-linux-x64.tar.gz
+tar xzf node-v8.9.4-linux-x64.tar.gz
+
 * PYTHON:
 
 # Hyperledger Fabric samples and Docker Tutorial

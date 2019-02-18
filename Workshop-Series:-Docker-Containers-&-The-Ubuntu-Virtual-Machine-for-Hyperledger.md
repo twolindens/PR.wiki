@@ -58,12 +58,20 @@ It is the platform of choice for many large enterprise blockchain solutions such
 Prerequisites Official site link: https://hyperledger-fabric.readthedocs.io/en/latest/prereqs.html
 Prerequisites script: https://github.com/hyperledger/composer/blob/master/packages/composer-website/jekylldocs/prereqs-ubuntu.sh
 
-* CURL: apt-get install curl
+* CURL: 
+```bash
+sudo apt-get install curl
+```
 * DOCKER and DOCKER compose: Use https://docs.docker.com/install/linux/docker-ce/ubuntu/ and follow the section "Install using the repository". Then add user to docker group 
 ```bash
 usermod -aG docker $(whoami)
 ```
-* GO lang: `https://dl.google.com/go/go1.11.5.linux-amd64.tar.gz`
+* GO lang: https://github.com/golang/go/wiki/Ubuntu
+```shell
+sudo add-apt-repository ppa:gophers/archive
+sudo apt-get update
+sudo apt-get install golang-1.10-go
+```
 * NODE.JS:
 * PYTHON:
 

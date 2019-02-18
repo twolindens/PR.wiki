@@ -70,7 +70,11 @@ usermod -aG docker $(whoami)
 ```shell
 sudo add-apt-repository ppa:gophers/archive
 sudo apt-get update
-sudo apt-get install golang-1.10-go
+sudo apt-get install golang-1.11-go
+
+#Add to ~/.bashrc
+export GOPATH=/usr/lib/go-1.11/bin
+export PATH=$PATH:$GOPATH
 ```
 * NODE.JS:
 * PYTHON:

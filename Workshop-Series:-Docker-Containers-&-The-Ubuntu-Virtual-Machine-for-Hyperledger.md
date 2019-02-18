@@ -55,9 +55,9 @@ It is the platform of choice for many large enterprise blockchain solutions such
    - Install LXDE: `sudo apt-get install lubuntu-desktop`
 
 # Hyperledger Prerequisites Fabric and Linux Tutorial
-Prerequisites : https://hyperledger-fabric.readthedocs.io/en/latest/prereqs.html
+Prerequisites Link: https://hyperledger-fabric.readthedocs.io/en/latest/prereqs.html
 * CURL: apt-get install curl
-* DOCKER and DOCKER compose: https://docs.docker.com/install/linux/docker-ce/ubuntu/
+* DOCKER and DOCKER compose: Use https://docs.docker.com/install/linux/docker-ce/ubuntu/ and follow the section "Install using the repository"
 * GO lang: 
 
 # Hyperledger Fabric samples and Docker Tutorial

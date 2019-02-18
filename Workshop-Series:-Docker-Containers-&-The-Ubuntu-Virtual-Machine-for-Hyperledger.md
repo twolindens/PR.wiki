@@ -58,7 +58,9 @@ It is the platform of choice for many large enterprise blockchain solutions such
 Prerequisites Link: https://hyperledger-fabric.readthedocs.io/en/latest/prereqs.html
 * CURL: apt-get install curl
 * DOCKER and DOCKER compose: Use https://docs.docker.com/install/linux/docker-ce/ubuntu/ and follow the section "Install using the repository"
-* GO lang: 
+* GO lang: `https://dl.google.com/go/go1.11.5.linux-amd64.tar.gz`
+* NODE.JS:
+* PYTHON:
 
 # Hyperledger Fabric samples and Docker Tutorial
 1. Fabric-samples docker images and containers: https://hyperledger-fabric.readthedocs.io/en/latest/install.html

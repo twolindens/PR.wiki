@@ -91,7 +91,9 @@ export PATH=$PATH:$GOPATH/bin:$NODEJSHOME/bin
 sudo apt-get install -y python-minimal
 ```
 # Hyperledger Fabric samples and Docker Tutorial
-Fabric-samples docker images and containers: https://hyperledger-fabric.readthedocs.io/en/latest/install.html
+* Install Fabric-samples docker images and containers: 
+
+https://hyperledger-fabric.readthedocs.io/en/latest/install.html
 
 ```bash
 curl -sSL http://bit.ly/2ysbOFE | bash -s -- 1.4.0
@@ -100,7 +102,25 @@ curl -sSL http://bit.ly/2ysbOFE | bash -s -- 1.4.0
 export FABRICHOME=$HOME/fabric-samples
 export PATH=$PATH:$GOPATH/bin:$NODEJSHOME/bin:$FABRICHOME/bin
 ```
+* Test docker installation
 
+https://docs.docker.com/get-started/
+
+```bash
+# run
+docker run hello-world
+
+# image
+docker image ls
+
+# container
+docker container ls --all
+docker container ls -aq
+
+# clean up
+docker rm -f $(docker ps -aq)
+docker rmi -f $(docker images | grep fabcar | awk '{print $3}')
+```
 # Hyperledger Application Demo
 1. Tutorial Writing First Application: https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html
 

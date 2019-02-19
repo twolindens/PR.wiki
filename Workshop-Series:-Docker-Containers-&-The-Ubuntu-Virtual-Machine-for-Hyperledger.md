@@ -120,6 +120,9 @@ docker container ls -aq
 # clean up
 docker rm -f $(docker ps -aq)
 docker rmi -f $(docker images | grep fabcar | awk '{print $3}')
+
+# help
+docker help rmi
 ```
 # Hyperledger Application Demo
 1. Tutorial Writing First Application: https://hyperledger-fabric.readthedocs.io/en/latest/write_first_app.html

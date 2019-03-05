@@ -38,6 +38,9 @@ It is the platform of choice for many large enterprise blockchain solutions such
 * or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
 
 ###  My Installation:
+Installation instructions for an Apple Mac laptop are thanks to Michael Lusignan and are posted here.
+
+The installation instructions below are tested on Windows 10 laptop.
 1. a windows 10 laptop with
 1. a virtualbox hypervisor that is running
 1. a ubuntu virtual machine with

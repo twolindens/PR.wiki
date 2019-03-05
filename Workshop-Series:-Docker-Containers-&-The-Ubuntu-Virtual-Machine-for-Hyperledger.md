@@ -38,7 +38,7 @@ It is the platform of choice for many large enterprise blockchain solutions such
 * or https://www.slideshare.net/welkaim/from-vm-to-container-to-serverless (slide 17 and 35)
 
 ###  My Installation:
-Installation instructions for an Apple Mac laptop are thanks to Michael Lusignan and are posted here.
+Installation instructions for an Apple Mac laptop are thanks to Michael Lusignan and are posted at https://git.io/fhx6F.
 
 The installation instructions below are tested on Windows 10 laptop.
 1. a windows 10 laptop with

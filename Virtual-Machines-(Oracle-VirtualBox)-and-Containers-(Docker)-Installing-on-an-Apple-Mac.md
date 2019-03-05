@@ -1,3 +1,7 @@
+Author: Michael Lusignan
+
+Shortened URL for this page: https://git.io/fhx6F
+
 NOTE: The installation instructions tested on Windows 10 are posted at https://git.io/fhdkn
 
 ## My Installation:

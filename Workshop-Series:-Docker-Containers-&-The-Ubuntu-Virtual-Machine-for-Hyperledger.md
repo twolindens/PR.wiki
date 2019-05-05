@@ -1,8 +1,8 @@
 Shortened URL for this page: https://git.io/fhdkn
-# Event
-**Event Link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/**
+# Events
+1. May 6, 2019 event link: https://www.meetup.com/bergeroncentre/events/260597672/
+1. February 6, 2019 event link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/
 
-Wednesday, February 6, 2019
 Hosted by Othalia Doe-Bruce From The BlockchainHub (theblockchainhub.org)
 
 When setting up your Hyperledger environment, it is essential to understand and have a good grasp of Docker Containers and the Ubuntu Virtual Machine Environment.

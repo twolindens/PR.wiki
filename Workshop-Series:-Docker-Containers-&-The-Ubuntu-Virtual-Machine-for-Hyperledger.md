@@ -1,7 +1,7 @@
 Shortened URL for this page: https://git.io/fhdkn
 # Events
-1. May 6, 2019 event link: https://www.meetup.com/bergeroncentre/events/260597672/
-1. February 6, 2019 event link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/
+* May 6, 2019 event link: https://www.meetup.com/bergeroncentre/events/260597672/
+* February 6, 2019 event link: https://www.meetup.com/The-BlockchainHub-v0/events/258112407/
 
 Hosted by Othalia Doe-Bruce From The BlockchainHub (theblockchainhub.org)
 
